@@ -1,0 +1,9 @@
+{
+  "appId": "app.opencut.mobile",
+  "appName": "OpenCut",
+  "webDir": "www",
+  "server": {
+    "url": "https://opencut.app",
+    "cleartext": false
+  }
+}
